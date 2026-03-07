@@ -53,9 +53,9 @@ Power BI Dashboard (KPIs, segmentation, retention, forecasting)
 ---
 
 # Repository Structure
-
+```
 retail-customer-analytics/
-
+│
 ├── notebooks/
 │   ├── 01_data_preparation.ipynb        # Data cleaning & quality assessment
 │   ├── 02_customer_analysis.ipynb       # Geographic Purchasing Behavior, RFM segmentation
@@ -84,6 +84,7 @@ retail-customer-analytics/
 │
 ├── requirements.txt
 └── README.md
+```
 
 ---
 
