@@ -3,11 +3,11 @@
 
 ![Python](https://img.shields.io/badge/Python-3.9-blue)
 ![SQL](https://img.shields.io/badge/PostgreSQL-Analytics-blue)
-![PowerBI](https://img.shields.io/badge/PowerBI-Dashboard-yellow)
+![Power BI](https://img.shields.io/badge/PowerBI-Dashboard-yellow)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-End-to-end data analytics project analyzing retail transactional data (540k+ transactions) using **PostgreSQL, Python, SQL, and Power BI**.
-The project focuses on customer behavior, revenue trends, retention patterns, and forecasting future revenue trends.
+End-to-end **customer analytics project** analyzing 540K+ retail transactions using PostgreSQL, Python, SQL, and Power BI.  
+The analysis focuses on **customer segmentation, retention behavior, revenue trends, and forecasting future revenue patterns**.
 
 ---
 
@@ -494,6 +494,9 @@ Cohort analysis tracks groups of customers who made their first purchase in the 
 
 **Tejasvi Bhavsar**  
 Data Analyst | Python | SQL | Power BI  
+
+🔗 GitHub: https://github.com/Tjsv21  
+🔗 LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN  
 
 ---
 
